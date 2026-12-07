@@ -1,0 +1,8 @@
+# Paper environment: Python 3.10.14, CUDA 12.1
+# Install PyTorch with CUDA 12.1 first:
+#   pip install torch==2.2.2 --index-url https://download.pytorch.org/whl/cu121
+torch==2.2.2
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.1
+matplotlib==3.9.2
