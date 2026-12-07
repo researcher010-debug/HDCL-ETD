@@ -1,0 +1,39 @@
+{
+  "title": "HDCL-ETD: Hybrid Deep Convolutional Learning Framework for Enhanced Threat Detection - Source Code",
+  "upload_type": "software",
+  "description": "<p>Official implementation of the paper <em>Towards Attribute Reduction with Fine-Grained Deep Representation Learning-based Threat Detection Approach for Cybersecurity Environments</em>.</p><p>HDCL-ETD is a privacy-aware intrusion detection framework. It applies Z-score standardisation, a hybrid feature-selection strategy (Information Gain, Chi-squared test, Recursive Feature Elimination, Mean Absolute Deviation and Dispersion Ratio), and a hybrid CNN-LSTM classifier trained with federated learning (FedAvg, 10 clients, non-IID data). The framework is evaluated on the ToN-IoT and CICIDS2017 datasets.</p><p>The datasets are not included; see README.md for download sources and usage instructions.</p>",
+  "creators": [
+    {
+      "name": "Al Fatais, Abdullah Mohammed",
+      "affiliation": "Department of Industrial Engineering, College of Engineering, King Khalid University, Abha 61421, Saudi Arabia"
+    },
+    {
+      "name": "Almuflih, Ali Saeed",
+      "affiliation": "Department of Industrial Engineering, College of Engineering, King Khalid University, Abha 61421, Saudi Arabia"
+    },
+    {
+      "name": "Almakayeel, Naif",
+      "affiliation": "Department of Industrial Engineering, College of Engineering, King Khalid University, Abha 61421, Saudi Arabia"
+    },
+    {
+      "name": "Hafiz P A, Azeem",
+      "affiliation": "Department of Industrial Engineering, College of Engineering, King Khalid University, Abha 61421, Saudi Arabia"
+    }
+  ],
+  "keywords": [
+    "Intrusion Detection",
+    "Federated Learning",
+    "Cyberattack Detection",
+    "Cybersecurity",
+    "Hybrid Deep Learning",
+    "CNN-LSTM",
+    "Feature Selection",
+    "Z-Score Normalization",
+    "ToN-IoT",
+    "CICIDS2017"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "version": "v1.0.0"
+}

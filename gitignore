@@ -1,0 +1,33 @@
+# ---- Datasets (not redistributed; download from official sources) ----
+Data/**
+!Data/
+!Data/Source/
+!Data/Source/ToN-IoT/
+!Data/Source/CICIDS2017/
+!Data/**/.gitkeep
+
+# ---- Experiment outputs ----
+Results/
+*.pt
+*.pth
+*.ckpt
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ---- Environments ----
+.venv/
+venv/
+env/
+.conda/
+.env
+
+# ---- IDE / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
